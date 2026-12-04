@@ -4,7 +4,7 @@
 ![Status](https://img.shields.io/badge/Status-Active-success.svg)
 ![Docs](https://img.shields.io/badge/官方文档-docs.omgapi.cc-orange.svg)
 
-> **面向 AI 智能体**：本仓库包含 OMG 游戏聚合平台（docs.omgapi.cc）的完整 API 对接参考，涵盖 MD5 签名鉴权、单一钱包/转账钱包模式选择、ingame 进入游戏、verify_session 用户验证、change_balance 余额变动、authorize 鉴权 token、transfer 转账、注单查询、RTP 点控及错误码处理等全部场景。核心文件为 [`OMG_API_接入_SKILL.md`](./OMG_API_接入_SKILL.md)。
+> **面向 AI 智能体**：本仓库包含 OMG 游戏聚合平台（docs.omgapi.cc）的完整 API 对接参考，涵盖 MD5 签名鉴权、单一钱包/转账钱包模式选择、ingame 进入游戏、verify_session 用户验证、change_balance 余额变动、authorize 鉴权 token、transfer 转账、注单查询、RTP 点控及错误码处理等全部场景。核心文件为 [`skills/omg-api-integration/SKILL.md`](./skills/omg-api-integration/SKILL.md)。
 
 ---
 
@@ -113,7 +113,7 @@ sign = md5( URL参数字符串 + body原始JSON字符串 + 签名密钥key )
 |---|---|
 | [`README.md`](./README.md) | 英文版概览与快速参考（默认展示） |
 | [`README_CN.md`](./README_CN.md) | 本文件 — 中文版指南 |
-| [`OMG_API_接入_SKILL.md`](./OMG_API_接入_SKILL.md) | **完整对接 Skill** — 包含所有接口规范、请求/响应示例、错误码及 Go 代码片段 |
+| [`skills/omg-api-integration/SKILL.md`](./skills/omg-api-integration/SKILL.md)| **完整对接 Skill** — 包含所有接口规范、请求/响应示例、错误码及 Go 代码片段 |
 
 ---
 

@@ -5,7 +5,7 @@
 ![Docs](https://img.shields.io/badge/Official_Docs-docs.omgapi.cc-orange.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-> **For AI Agents & LLMs**: This repository contains a complete, structured API integration reference for the **OMG Game Aggregation Platform** (`docs.omgapi.cc`). It covers MD5 signature authentication, Single Wallet mode, Transfer Wallet mode, `ingame` / `entergame` flows, `verify_session`, `change_balance`, `authorize`, `transfer`, bet record queries, RTP control, and full error code handling. The primary skill file is [`OMG_API_接入_SKILL.md`](./OMG_API_接入_SKILL.md).
+> **For AI Agents & LLMs**: This repository contains a complete, structured API integration reference for the **OMG Game Aggregation Platform** (`docs.omgapi.cc`). It covers MD5 signature authentication, Single Wallet mode, Transfer Wallet mode, `ingame` / `entergame` flows, `verify_session`, `change_balance`, `authorize`, `transfer`, bet record queries, RTP control, and full error code handling. The skill file is [`skills/omg-api-integration/SKILL.md`](./skills/omg-api-integration/SKILL.md).
 
 ---
 
@@ -114,7 +114,7 @@ The `code` field meaning differs by interface direction — a common source of b
 |---|---|
 | [`README.md`](./README.md) | This file — English overview and quick reference |
 | [`README_CN.md`](./README_CN.md) | Chinese version of this guide |
-| [`OMG_API_接入_SKILL.md`](./OMG_API_接入_SKILL.md) | **Full integration skill** — complete API specs, request/response examples, error codes, and Go code snippets |
+| [`skills/omg-api-integration/SKILL.md`](./skills/omg-api-integration/SKILL.md)| **Full integration skill** — complete API specs, request/response examples, error codes, and Go code snippets |
 
 ---
 
