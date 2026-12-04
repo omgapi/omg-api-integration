@@ -1,6 +1,6 @@
 ---
 name: omg-api-integration
-description: Use when 第三方对接 OMG 游戏 API（docs.omgapi.cc），涉及签名鉴权、单一钱包/转账钱包模式选择、ingame 进入游戏、verify_session 用户验证、change_balance 余额变动、authorize 鉴权 token、transfer 转账、注单查询、RTP 点控、错误码处理等场景
+description: "This guide is intended for use when integrating the OMG game aggregation API (docs.omgapi.cc). It covers features such as slot, fishing, and casino game APIs, MD5 signatures, seamless (single) and transfer wallets, in-game authorization (verify_session, authorize), balance updates (change_balance, transfer), bet records, RTP control, and system error codes.. 第三方对接 OMG 游戏 API，涉及签名鉴权、单一钱包/转账钱包、进入游戏、余额回调、转账、注单查询、RTP 点控、错误码处理等场景"
 ---
 
 # OMG 游戏 API 对接参考
@@ -52,10 +52,11 @@ sign = md5( url参数字符串 + body的JSON字符串 + 签名密钥key )
 **签名样例**：
 
 ```
-URL:  {OMG_API_URL}/api/luck/Balance/GetBalance?trace_id=dhf1aboc1iio
-key:  39a6581c31ef3203a22edb2daa2ab6d1
-拼接: trace_id=dhf1aboc1iio{"player_logon_token":"...","account_id":"1002402","timestamp":1711971655}39a6581c31ef3203a22edb2daa2ab6d1
-sign: e3f8dc79e875e46f6755ef540c2d24f3
+URL:  {OMG_API_URL}/api/xxx?trace_id=demo123456
+key:  your_secret_key
+body: {"uname":"test_user_001","timestamp":1700000000}
+拼接: trace_id=demo123456{"uname":"test_user_001","timestamp":1700000000}your_secret_key
+sign: 54452fedac2a5f6a392bea9585929863
 ```
 
 **Go 实现要点（发送请求，避开重新序列化陷阱）**：
@@ -211,7 +212,7 @@ sign: <md5 签名>
 {
   "code": 0,
   "msg": "success",
-  "data": { "gameurl": "https://m.pgf-aspb7a-test.cc/1/index.html?..." }
+  "data": { "gameurl": "https://{GAME_HOST}/1/index.html?..." }
 }
 ```
 
